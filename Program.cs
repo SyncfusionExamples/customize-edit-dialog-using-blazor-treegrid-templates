@@ -2,7 +2,6 @@ using CustomizeEditDialog.Components;
 using Syncfusion.Blazor;
 
 var builder = WebApplication.CreateBuilder(args);
-Syncfusion.Licensing.SyncfusionLicenseProvider.RegisterLicense("");
 
 // Add services to the container.
 builder.Services.AddRazorComponents()
